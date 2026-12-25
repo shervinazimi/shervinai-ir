@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shervin AI | صفحه‌ی معرفی کسب‌وکارت را با هوش مصنوعی بساز</title>
+<meta name="description" content="صفحه‌ی معرفی کسب‌وکارت را با هوش مصنوعی بساز؛ نمونه‌ها را ببین، کلمه‌ی «صفحه» را در اینستاگرام دایرکت کن و لینک صفحه‌ات را تحویل بگیر.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+  :root{
+    --bg:#070b16; --panel:rgba(255,255,255,.04); --line:rgba(255,255,255,.09);
+    --text:#e5e7eb; --muted:#a7b0c2; --violet:#7c3aed; --blue:#2563eb; --cyan:#22d3ee;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Vazirmatn,Tahoma,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.9}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+  .grad{background:linear-gradient(92deg,#a78bfa,#60a5fa,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .glass{background:var(--panel);border:1px solid var(--line);border-radius:1.25rem}
+  .btn{display:inline-block;border-radius:999px;padding:.7rem 1.6rem;font-weight:700;font-size:.95rem;transition:transform .15s ease,opacity .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:linear-gradient(92deg,var(--violet),var(--blue));color:#fff;box-shadow:0 10px 40px -12px rgba(124,58,237,.65)}
+  .btn-ghost{border:1px solid var(--line);color:var(--text);background:var(--panel)}
+  header{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);background:rgba(7,11,22,.88);backdrop-filter:blur(10px)}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+  .brand{display:flex;align-items:center;gap:.6rem;font-weight:800;color:#fff;font-size:1.05rem;direction:ltr}
+  .brand img{width:2.5rem;height:2.5rem;border-radius:.75rem}
+  nav{display:none;gap:1.75rem;font-size:.9rem;color:var(--muted)}
+  nav a:hover{color:#fff}
+  @media(min-width:768px){nav{display:flex}}
+  section{padding:4.5rem 0}
+  .hero{text-align:center;padding:5.5rem 0 4.5rem;position:relative}
+  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(40rem 20rem at 50% 0%,rgba(124,58,237,.28),transparent 70%);pointer-events:none}
+  .hero>*{position:relative}
+  .chip{display:inline-block;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:.3rem 1rem;font-size:.78rem;font-weight:700;color:var(--cyan)}
+  h1{font-size:2.2rem;line-height:1.5;color:#fff;margin:1.6rem auto 1rem;max-width:46rem;font-weight:800}
+  @media(min-width:768px){h1{font-size:3.4rem}}
+  h2{font-size:1.7rem;color:#fff;margin:0 0 .6rem;font-weight:800;text-align:center}
+  .sub{color:var(--muted);max-width:38rem;margin:0 auto 2rem;text-align:center}
+  .hero-cta{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+  .grid{display:grid;gap:1.25rem}
+  @media(min-width:768px){.grid-3{grid-template-columns:repeat(3,1fr)} .grid-2{grid-template-columns:repeat(2,1fr)}}
+  .card{overflow:hidden}
+  .card .preview{height:13rem;overflow:hidden;background:#0a0e1c;position:relative}
+  .card iframe{width:200%;height:200%;transform:scale(.5);transform-origin:top right;border:0;pointer-events:none;background:#0a0e1c}
+  .card .meta{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:1rem 1.25rem}
+  .card .meta h3{margin:0;font-size:1rem;color:#fff}
+  .card .meta a{color:var(--cyan);font-size:.85rem;font-weight:700;white-space:nowrap}
+  .pager{display:flex;gap:.5rem;justify-content:center;margin-top:1.75rem}
+  .pager button{width:2.5rem;height:2.5rem;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-family:inherit;font-weight:700;cursor:pointer}
+  .pager button[aria-current="page"]{background:linear-gradient(92deg,var(--violet),var(--blue));color:#fff;border-color:transparent}
+  .step{padding:1.75rem;text-align:center}
+  .step .num{width:3rem;height:3rem;margin:0 auto 1rem;border-radius:999px;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;background:linear-gradient(92deg,var(--violet),var(--blue))}
+  .step h3{color:#fff;margin:.2rem 0 .4rem}
+  .step p{color:var(--muted);margin:0;font-size:.93rem}
+  .price{padding:2rem}
+  .price h3{color:#fff;margin:0 0 .3rem;font-size:1.15rem}
+  .price .amount{font-size:1.9rem;font-weight:800;color:#fff;margin:.6rem 0}
+  .price .amount small{font-size:.85rem;color:var(--muted);font-weight:400}
+  .price ul{list-style:none;padding:0;margin:1rem 0 1.5rem;color:var(--muted);font-size:.93rem}
+  .price li{padding:.3rem 0}
+  .price li::before{content:"✓ ";color:var(--cyan);font-weight:800}
+  .price.featured{border-color:rgba(124,58,237,.55);box-shadow:0 0 60px -18px rgba(124,58,237,.7)}
+  .faq{max-width:46rem;margin:0 auto}
+  details{border:1px solid var(--line);background:var(--panel);border-radius:1rem;padding:1rem 1.25rem;margin-bottom:.8rem}
+  summary{cursor:pointer;font-weight:700;color:#fff}
+  details p{color:var(--muted);margin:.6rem 0 0;font-size:.93rem}
+  footer{border-top:1px solid var(--line);padding:2.5rem 0;text-align:center;color:var(--muted);font-size:.9rem}
+  footer .brand{justify-content:center;margin-bottom:1rem}
+  footer .links{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;margin-bottom:1rem}
+  footer .links a:hover{color:#fff}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap header-in">
+    <a class="btn btn-primary" href="https://instagram.com/aiwithshervin" target="_blank" rel="noopener noreferrer">سفارش در اینستاگرام</a>
+    <nav>
+      <a href="#samples">نمونه‌ها</a>
+      <a href="#how">چطور کار می‌کند</a>
+      <a href="#pricing">قیمت‌ها</a>
+      <a href="#faq">سوالات</a>
+    </nav>
+    <a class="brand" href="./"><img src="assets/logo.png" alt="لوگوی Shervin AI">Shervin AI</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="chip">ساخت صفحه‌ی معرفی با هوش مصنوعی</span>
+    <h1>صفحه‌ی معرفی کسب‌وکارت را <span class="grad">با هوش مصنوعی</span> بساز</h1>
+    <p class="sub">بدون نیاز به طراح و بدون انتظار طولانی؛ اطلاعات کسب‌وکارت را بفرست و یک صفحه‌ی شیک و آماده‌ی اشتراک‌گذاری تحویل بگیر تا مشتری‌ها راحت‌تر پیدایت کنند.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="https://instagram.com/aiwithshervin" target="_blank" rel="noopener noreferrer">دایرکت اینستاگرام</a>
+      <a class="btn btn-ghost" href="#samples">دیدن نمونه‌ها</a>
+    </div>
+  </section>
+
+  <section id="samples">
+    <h2>نمونه‌ها</h2>
+    <p class="sub">چند نمونه از صفحه‌هایی که با همین سیستم ساخته شده‌اند. روی هر نمونه بزن تا صفحه‌ی کاملش را ببینی.</p>
+    <div class="grid grid-3" id="gallery"></div>
+    <div class="pager" id="pager" aria-label="صفحه‌بندی نمونه‌ها"></div>
+  </section>
+
+  <section id="how">
+    <h2>چطور کار می‌کند؟</h2>
+    <p class="sub">فقط در سه قدم ساده، بدون فرم‌های پیچیده و بدون دردسر فنی.</p>
+    <div class="grid grid-3">
+      <div class="glass step">
+        <div class="num">۱</div>
+        <h3>کلمه‌ی «صفحه» را دایرکت کن</h3>
+        <p>در اینستاگرام به <span dir="ltr">@aiwithshervin</span> پیام بده و فقط بنویس: صفحه</p>
+      </div>
+      <div class="glass step">
+        <div class="num">۲</div>
+        <h3>اطلاعات کسب‌وکارت را بفرست</h3>
+        <p>اسم کسب‌وکار، نوع فعالیت، شماره تماس و اگر عکس و متن آماده داری، همان‌ها را بفرست.</p>
+      </div>
+      <div class="glass step">
+        <div class="num">۳</div>
+        <h3>لینک صفحه‌ات را تحویل بگیر</h3>
+        <p>صفحه‌ات ساخته می‌شود و لینکش را می‌گیری تا در بیو، استوری و پیام‌ها به اشتراک بگذاری.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2>قیمت‌ها</h2>
+    <p class="sub">شفاف و ساده؛ اول رایگان شروع کن، هر وقت خواستی حرفه‌ای شو.</p>
+    <div class="grid grid-2">
+      <div class="glass price">
+        <h3>رایگان</h3>
+        <div class="amount">۰ تومان</div>
+        <ul>
+          <li>صفحه‌ی معرفی آماده‌ی اشتراک‌گذاری</li>
+          <li>با برند Shervin AI</li>
+          <li>مناسب شروع و تست ایده</li>
+        </ul>
+        <a class="btn btn-ghost" href="https://instagram.com/aiwithshervin" target="_blank" rel="noopener noreferrer">شروع رایگان</a>
+      </div>
+      <div class="glass price featured">
+        <h3>حرفه‌ای</h3>
+        <div class="amount">۳٫۹۹ میلیون تومان <small>/ سالانه</small></div>
+        <ul>
+          <li>بدون برند Shervin AI</li>
+          <li>دامنه‌ی اختصاصی خودت</li>
+          <li>عکس و متن خودت در صفحه</li>
+          <li>ظاهر کاملاً متعلق به کسب‌وکارت</li>
+        </ul>
+        <a class="btn btn-primary" href="https://instagram.com/aiwithshervin" target="_blank" rel="noopener noreferrer">سفارش حرفه‌ای</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>سوالات متداول</h2>
+    <p class="sub">جواب سوال‌های پرتکرار را اینجا ببین؛ سوال دیگری داشتی، در دایرکت بپرس.</p>
+    <div class="faq">
+      <details>
+        <summary>ساخت صفحه چقدر طول می‌کشد؟</summary>
+        <p>بعد از اینکه اطلاعات کامل کسب‌وکارت را بفرستی، صفحه‌ات در کوتاه‌ترین زمان ممکن ساخته و لینکش برایت ارسال می‌شود؛ خبری از هفته‌ها انتظار برای طراح نیست.</p>
+      </details>
+      <details>
+        <summary>عکس و متن خودم را می‌شود در صفحه گذاشت؟</summary>
+        <p>بله، در پلن حرفه‌ای عکس‌ها و متن‌های خودت در صفحه قرار می‌گیرد تا صفحه دقیقاً شبیه کسب‌وکار خودت باشد.</p>
+      </details>
+      <details>
+        <summary>می‌توانم دامنه‌ی خودم را داشته باشم؟</summary>
+        <p>بله، در پلن حرفه‌ای صفحه روی دامنه‌ی اختصاصی خودت بالا می‌آید تا برندت مستقل و حرفه‌ای دیده شود.</p>
+      </details>
+      <details>
+        <summary>بعداً می‌شود صفحه را ویرایش کرد؟</summary>
+        <p>بله، اگر اطلاعاتت عوض شد یا خواستی چیزی به صفحه اضافه کنی، در دایرکت بگو تا ویرایش انجام شود.</p>
+      </details>
+      <details>
+        <summary>برای شروع چه چیزی لازم است؟</summary>
+        <p>فقط کلمه‌ی «صفحه» را در اینستاگرام دایرکت کن و بعد اسم کسب‌وکار، نوع فعالیت و شماره تماست را بفرست. همین!</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/logo.png" alt="لوگوی Shervin AI">Shervin AI</a>
+    <div class="links">
+      <a href="https://instagram.com/aiwithshervin" target="_blank" rel="noopener noreferrer">اینستاگرام</a>
+      <a href="https://x.com/aiwithshervin" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="https://github.com/shervinazimi" target="_blank" rel="noopener noreferrer">گیت‌هاب</a>
+      <a href="https://shervinai.com" target="_blank" rel="noopener noreferrer">shervinai.com</a>
+    </div>
+    <div>ساخته‌شده با هوش مصنوعی توسط Shervin AI</div>
+  </div>
+</footer>
+
+<script>
+  var samples = [
+    { slug: "site-20261223-782c", title: "فروشگاه پوشاک کودک و نوزاد" },
+    { slug: "book-store", title: "کتاب‌فروشی" },
+    { slug: "optometry-fa", title: "نوآوری در اپتومتری" },
+    { slug: "sports-equipment-fa", title: "تجهیزات ورزشی هوشمند" },
+    { slug: "pastry-ai-fa", title: "هنر قنادی و هوش مصنوعی" },
+    { slug: "cafe-management-fa", title: "مدیریت هوشمند کافی‌شاپ" }
+  ];
+  var perPage = 3;
+  var pageCount = Math.ceil(samples.length / perPage);
+  var gallery = document.getElementById("gallery");
+  var pager = document.getElementById("pager");
+  var faDigits = ["۰","۱","۲","۳","۴","۵","۶","۷","۸","۹"];
+  function faNum(n){ return String(n).split("").map(function(d){ return faDigits[+d]; }).join(""); }
+
+  function render(page){
+    gallery.innerHTML = "";
+    samples.slice(page * perPage, page * perPage + perPage).forEach(function(s){
+      var url = "https://shervinai.com/sites/" + s.slug + "/";
+      var card = document.createElement("article");
+      card.className = "glass card";
+      card.innerHTML =
+        '<div class="preview"><iframe loading="lazy" title="' + s.title + '" src="' + url + '"></iframe></div>' +
+        '<div class="meta"><h3>' + s.title + '</h3>' +
+        '<a href="' + url + '" target="_blank" rel="noopener noreferrer">دیدن صفحه ←</a></div>';
+      gallery.appendChild(card);
+    });
+    pager.innerHTML = "";
+    for (var i = 0; i < pageCount; i++){
+      (function(i){
+        var b = document.createElement("button");
+        b.type = "button";
+        b.textContent = faNum(i + 1);
+        if (i === page) b.setAttribute("aria-current", "page");
+        b.setAttribute("aria-label", "صفحه‌ی " + faNum(i + 1) + " نمونه‌ها");
+        b.addEventListener("click", function(){ render(i); });
+        pager.appendChild(b);
+      })(i);
+    }
+  }
+  render(0);
+</script>
+</body>
+</html>
