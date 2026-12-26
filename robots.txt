@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shervinai.ir/sitemap.xml
